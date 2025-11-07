@@ -1,0 +1,8 @@
+{
+  "氏名": "TaxPayer_Name",
+  "住所": "TaxPayer_Address",
+  "給与所得控除後の金額": "Income_Salary_AfterDeduction",
+  "雑所得": "Income_Other",
+  "扶養親族数": "Dependents_Count",
+  "源泉徴収税額": "Withholding_Tax"
+}

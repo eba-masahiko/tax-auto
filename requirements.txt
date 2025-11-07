@@ -1,0 +1,9 @@
+Flask
+pytesseract
+Pillow
+werkzeug
+lxml
+xmlschema
+signxml
+google-cloud-vision
+requests
